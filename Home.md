@@ -1,5 +1,5 @@
 <div align="center">
-	<a href="https://www.debately.study/">
+	<a href="https://basicwebchatapp.s3.ap-south-1.amazonaws.com/image.jpg">
 		<img src="" alt="Accord Project Logo" width="600" />
 	</a>
 </div>
