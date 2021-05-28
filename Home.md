@@ -1,6 +1,6 @@
 <div align="center">
-	<a href="https://basicwebchatapp.s3.ap-south-1.amazonaws.com/image.jpg">
-		<img src="" alt="Accord Project Logo" width="600" />
+	
+	<img src="https://basicwebchatapp.s3.ap-south-1.amazonaws.com/image.jpg" alt="Accord Project Logo" width="600" />
 	</a>
 </div>
 
