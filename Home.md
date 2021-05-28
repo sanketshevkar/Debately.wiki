@@ -1,6 +1,6 @@
 <div align="center">
-	
-	<img src="https://basicwebchatapp.s3.ap-south-1.amazonaws.com/image.jpg" alt="Accord Project Logo" width="600" />
+	<a href="https://www.debately.study/">
+		<img src="https://basicwebchatapp.s3.ap-south-1.amazonaws.com/image.jpg" alt=" Project Logo" width="600" />
 	</a>
 </div>
 
