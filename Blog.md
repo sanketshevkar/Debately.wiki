@@ -4,6 +4,7 @@
 	</a>
 </div>
 ---
+
 # Technology Stack
 
 ### FastAPI
@@ -20,18 +21,18 @@ WebRTC: (Web Real-Time Communication) is a technology that enables Web applicati
 
 ### MongoDB
 MongoDB is a cross-platform, document-oriented NoSQL database that provides, high performance, high availability, and easy scalability. MongoDB works on the concept of collection and document.
-[MongoDB](https://docs.mongodb.com/)
+(https://docs.mongodb.com/)
 
 ### ReactJS / NodeJS
 Node.js is a very powerful JavaScript-based platform built on 
 Google Chrome's JavaScript V8 Engine. It is used to develop I/O intensive web applications like video streaming sites, single-page applications, 
 and other web applications. Node.js is open-source, completely free, and used by thousands of developers around the world.
-[Node.js](https://nodejs.org/en/docs/)
+(https://nodejs.org/en/docs/)
 
 ### Symbl.ai
 Symbl.ai offers a comprehensive suite of APIs for analyzing natural human conversations without the use of upfront training data, wake words, or custom classifiers.
-[Syml.ai] (https://symbl.ai/)
+(https://symbl.ai/)
 
 ### Magic.ai
 With a few lines of code, no bloat, and zero unnecessary config, your app can support a variety of passwordless login methods. Our SDKs make it easy to get up and running with battle-tested authentication, so you can ship faster.
-[Magic.ai] (https://docs.magic.link/)
+(https://docs.magic.link/)
