@@ -20,6 +20,7 @@ All the team members of tier-4 are of different political ideologies but debates
 * React: frontend
 * FastAPI: backend
 * WebRTC: audiocalls
+* MongoDB: For database
 * Firebase: Signalling server and hosting frontend
 * SymblAI: Live stream analysis and debate report analysis
 * Magic links: for passwordless authentication
