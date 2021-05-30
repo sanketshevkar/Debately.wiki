@@ -10,11 +10,11 @@
 
 # Why And What
 
-## Problem deabtely soleves:
-Since last few years online and TV debate are now downgraded. Debates helps us have healthy discusions and solve problems within the society which helps to build a diverse and inclusive society. We have build a AI based audio chatting webapp using react, webrtc and Symbl.ai to conduct and practice healthy debate.
+## Problem deabtely solves:
+Since last few years online and TV debate are now downgraded. Debates helps us have healthy discussions and solve problems within the society which helps to build a diverse and inclusive society. We have build a AI based audio chatting webapp using react, webrtc and Symbl.ai to conduct and practice healthy debate.
 
-## Inspiarton dor debately:
-All the team members of tier-4 are of different political ideologies but debates have helped us to share experiences, solve problems and work in a team. We wanted a tool using which we could analyse or debates and conversations. Tis led to the development of Debately.
+## Inspiration for debately:
+All the team members of tier-4 are of different political ideologies but debates have helped us to share experiences, solve problems and work in a team. We wanted a tool using which we could analyse or debates and conversations. This led to the development of Debately.
 
 ## Technologies Used:
 * React: frontend
