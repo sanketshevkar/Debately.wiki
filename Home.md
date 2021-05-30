@@ -10,4 +10,16 @@
 
 # Why And What
 
-Many people who are really into the art of debating and want to work their speaking skills have to no other option but to attend and participate in the events that happen nearby.Not just that knowing and finding out about such events being hosted in itself is a huge work.Not just that,after the pandemic,everything has become virtual and it is even more difficult to do so.Simply put,there is no safe haven for us fellow debaters.This was the motivation behind the project.Debate competitions and participating in them not only helps us to improve on their speaking skills and makes us more confident in expressing our views and emotions to the public/crowd but also helps us in inculcating important skills such as critical thinking,empathetic skills and also helps us in giving quick,decisive and impromptu answers to any questions thrown at us.Not just that,our platform will also help us in increasing our capability to connect with individuals and become social in these times when being away from people physically has become the new normal.We hope to provide a positive,safe and a cultivating environment to all our users so that they can utilize the platform for their personal and professional development to the fullest.
+## Problem deabtely soleves:
+Since last few years online and TV debate are now downgraded. Debates helps us have healthy discusions and solve problems within the society which helps to build a diverse and inclusive society. We have build a AI based audio chatting webapp using react, webrtc and Symbl.ai to conduct and practice healthy debate.
+
+## Inspiarton dor debately:
+All the team members of tier-4 are of different political ideologies but debates have helped us to share experiences, solve problems and work in a team. We wanted a tool using which we could analyse or debates and conversations. Tis led to the development of Debately.
+
+## Technologies Used:
+* React: frontend
+* FastAPI: backend
+* WebRTC: audiocalls
+* Firebase: Signalling server and hosting frontend
+* SymblAI: Live stream analysis and debate report analysis
+* Magic links: for passwordless authentication
