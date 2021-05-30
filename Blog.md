@@ -5,19 +5,18 @@
 </div>
 
 ---
-
-# Friday 28/05/2021
-
-[Task 1](url)
-
-# Saturday 29/05/2021
+# FastAPI
 
 [Task 1](url)
 
-[Task 2](url)
-
-# Sunday 30/05/2021
+# MongoDB
 
 [Task 1](url)
 
-[Task 2](url)
+# WebRTC
+
+[Task 1](url)
+
+# ReactJS
+
+[Task 1](url)
